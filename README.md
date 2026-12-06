@@ -19,5 +19,4 @@ BigData_HW3/
 │   │   ├── feature_importance.png         # 변수 중요도 상위 피처 시각화
 │   │   └── shap_summary.png               # SHAP 기반 모델 해석 요약 그래프
 │   └── experiment_results.csv             # Base, Exp-1, Exp-2, Exp-3 및 모델별 성능 비교표
-├── requirements.txt                       # 실행 환경 의존성 목록
 └── README.md                              # 프로젝트 개요, 실행 방법 및 실험 요약
